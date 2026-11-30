@@ -30,7 +30,7 @@ RedeSocialGrafos/
 │   ├── Index.cshtml             # Front-end Razor Pages + SVG interativo e Tailwind CSS
 │   └── Index.cshtml.cs          # Code-Behind (PageModel) que processa os formulários HTTP
 ├── Program.cs                   # Configuração do pipeline ASP.NET Core e Injeção de Dependência
-└── RedeSocialGrafos.csproj      # Arquivo de projeto e dependências do .NET 8
+└── projeto_grafos_cs.csproj      # Arquivo de projeto e dependências do .NET 8
 ```
 
 ---
@@ -57,7 +57,7 @@ RedeSocialGrafos/
 
 ```bash
 git clone <URL_DO_SEU_REPOSITORIO>
-cd RedeSocialGrafos
+cd projeto_grafos_cs
 ```
 
 ### 2. Restaurar dependências e compilar o código
