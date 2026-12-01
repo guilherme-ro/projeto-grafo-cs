@@ -21,7 +21,7 @@ A aplicação simula uma rede social onde os usuários são representados como *
 O projeto segue a organização padrão do **ASP.NET Core Razor Pages**, separando a estrutura de dados pura, o gerenciamento de estado em memória e a camada de apresentação:
 
 ```text
-RedeSocialGrafos/
+projeto_grafos_cs/
 ├── Structures/
 │   └── Graph.cs                 # Implementação genérica da estrutura de dados Grafo<T>
 ├── Services/
